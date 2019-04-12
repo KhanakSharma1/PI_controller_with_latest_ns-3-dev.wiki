@@ -10,8 +10,14 @@
 
 1. Read the HTML page that refers to the changes to be made in the programs.
 2. Setting up waf and build ns-3-dev in our systems
-2. Started to modify the code of pi-queue-disc.cc
+3. Started to modify the code of pi-queue-disc.cc.
+3. Started to modify the code of pi-queue-disc.h.
+4. Met with the TA's to resolve errors.
 
 ### Week 3: 31/3/19 - 07/04/19
+1. Finished modifying pi-queue-disc.cc.
+2. Finished modifying pi-queue-disc.h.
+3. Upgraded the Test Suite as well.
 
-### Week 1: 07/04/19 - 14/04/19
+### Week 4: 07/04/19 - 14/04/19
+1. Started working on making an example to test PI called pi-vs-pie.cc
