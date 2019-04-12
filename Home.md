@@ -20,4 +20,6 @@
 3. Upgraded the Test Suite as well.
 
 ### Week 4: 07/04/19 - 14/04/19
-1. Started working on making an example to test PI called pi-vs-pie.cc
+1. Started working on making an example to test PI called pi-vs-pie.cc.
+2. Met with the TA to resolve some issues.
+3. Finished creating the example file to test PI (pi-vs-pie.cc).
