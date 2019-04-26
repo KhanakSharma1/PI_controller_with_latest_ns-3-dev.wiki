@@ -23,3 +23,12 @@
 1. Started working on making an example to test PI called pi-vs-pie.cc.
 2. Met with the TA to resolve some issues.
 3. Finished creating the example file to test PI (pi-vs-pie.cc).
+
+### Week 6: 14/04/19 - 21/04/19
+1. End Semester Examination.
+
+### Week 6: 21/04/19 - 25/04/19
+1. Verified pi-vs-pie example code with the mentor.
+2. Updated the documentation file.
+3. Updated the wiki file.
+4. Finished the project.
