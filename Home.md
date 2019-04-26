@@ -30,5 +30,5 @@
 ### Week 6: 21/04/19 - 25/04/19
 1. Verified pi-vs-pie example code with the mentor.
 2. Updated the documentation file.
-3. Updated the wiki file.
+3. Updated the wiki.
 4. Finished the project.
